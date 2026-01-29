@@ -1,0 +1,277 @@
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+Array
+(
+)
+
+QUERY: UPDATE barang SET nm_barang = 'susu', jumlah = '2', satuan = 'liter', harga = '14500.00', total = '29000.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu', jumlah = '3', satuan = 'liter', harga = '14500.00', total = '29000.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu', jumlah = '2', satuan = 'liter', harga = '14500.00', total = '29000.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu', jumlah = '2', satuan = 'liter', harga = '14500.00', total = '29000.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu', jumlah = '3', satuan = 'liter', harga = '14500.00', total = '43500' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu', jumlah = '5', satuan = 'liter', harga = '14500.00', total = '72500' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu', jumlah = '5', satuan = 'liter', harga = '14500.00', total = '72500' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '14500.00', total = '72500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '14500.00', total = '72500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '14500.00', total = '72500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '14500.00', total = '72500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu uht', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '14500.00', total = '72500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu uht', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '14500.00', total = '43500' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu uht', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '14500.00', total = '43500' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu uht', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '14500.00', total = '43500' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu uht', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '14500.00', total = '43500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu uht', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '14500.00', total = '43500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu uht', jumlah = '3', satuan = 'Pcs', harga = '14500.00', total = '43500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu uht', jumlah = '3', satuan = 'Pcs', harga = '14500.00', total = '43500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu uht', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '14500.00', total = '43500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu uht', jumlah = '3', satuan = 'Pcs', harga = '14500.00', total = '43500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu uht', jumlah = '3', satuan = 'Pcs', harga = '14500.00', total = '43500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu uht', jumlah = '3', satuan = 'Pcs', harga = '14500.00', total = '43500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'susu uht', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '14500.00', total = '43500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '2', satuan = 'Kg\nLiter\nPcs', harga = '4700.00', total = '9400' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '2', satuan = 'Kg\nLiter\nPcs', harga = '4700.00', total = '9400' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'roti', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '2000.00', total = '10000' WHERE kd_barang = '5467'
+QUERY: UPDATE barang SET nm_barang = 'roti', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '2000.00', total = '10000' WHERE kd_barang = '5467'
+QUERY: UPDATE barang SET nm_barang = 'sosis', jumlah = '4', satuan = 'Kg\nLiter\nPcs', harga = '2000.00', total = '8000' WHERE kd_barang = '99821'
+QUERY: UPDATE barang SET nm_barang = 'susu', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '14500.00', total = '72500' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'kerupuk', jumlah = '3', satuan = 'pcs', harga = '3000', total = '9000' WHERE kd_barang = '989876'
+QUERY: UPDATE barang SET nm_barang = 'kerupuk', jumlah = '3', satuan = 'pcs', harga = '1000', total = '3000' WHERE kd_barang = '19987'
+QUERY: UPDATE barang SET nm_barang = 'kerupuk', jumlah = '3', satuan = 'pcs', harga = '1000', total = '3000' WHERE kd_barang = '19987'
+QUERY: UPDATE barang SET nm_barang = 'kerupuk', jumlah = '3', satuan = 'pcs', harga = '1000', total = '3000' WHERE kd_barang = '19987'
+QUERY: UPDATE barang SET nm_barang = 'kerupuk', jumlah = '3', satuan = 'pcs', harga = '1000', total = '3000' WHERE kd_barang = '19987'
+QUERY: UPDATE barang SET nm_barang = 'kerupuk', jumlah = '3', satuan = 'pcs', harga = '1000', total = '3000' WHERE kd_barang = '19987'
+QUERY: UPDATE barang SET nm_barang = 'susu', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '14500.00', total = '72500.00' WHERE kd_barang = '1210'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '2', satuan = 'Kg\nLiter\nPcs', harga = '4700.00', total = '9400.00' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'roti', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '2000.00', total = '10000.00' WHERE kd_barang = '5467'
+QUERY: UPDATE barang SET nm_barang = 'sosis', jumlah = '4', satuan = 'Kg\nLiter\nPcs', harga = '2000.00', total = '8000.00' WHERE kd_barang = '99821'
+QUERY: UPDATE barang SET nm_barang = 'kerupuk', jumlah = '3', satuan = 'pcs', harga = '1000', total = '3000' WHERE kd_barang = '19987'
+QUERY: UPDATE barang SET nm_barang = 'kerupuk', jumlah = '3', satuan = 'pcs', harga = '1000', total = '3000' WHERE kd_barang = '19987'
+QUERY: UPDATE barang SET nm_barang = 'kerupuk', jumlah = '3', satuan = 'pcs', harga = '1000', total = '3000' WHERE kd_barang = '19987'
+QUERY: UPDATE barang SET nm_barang = 'kerupuk', jumlah = '3', satuan = 'pcs', harga = '1000', total = '3000' WHERE kd_barang = '1998'
+QUERY: UPDATE barang SET nm_barang = 'kerupuk', jumlah = '3', satuan = 'pcs', harga = '1000', total = '3000' WHERE kd_barang = '1998'
+QUERY: UPDATE barang SET nm_barang = 'kerupuk', jumlah = '3', satuan = 'pcs', harga = '1000', total = '3000' WHERE kd_barang = '1998'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '4', satuan = 'pcs', harga = '4700', total = '18800' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '4', satuan = 'pcs', harga = '4700', total = '18800' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '4', satuan = 'pcs', harga = '4700', total = '18800' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'kerupuk', jumlah = '2', satuan = 'pcs', harga = '1000', total = '2000' WHERE kd_barang = '1010'
+QUERY: UPDATE barang SET nm_barang = 'kerupuk', jumlah = '2', satuan = 'pcs', harga = '1000', total = '2000' WHERE kd_barang = '1010'
+QUERY: UPDATE barang SET nm_barang = 'snack', jumlah = '5', satuan = 'pcs', harga = '3000', total = '15000' WHERE kd_barang = '1523'
+QUERY: UPDATE barang SET nm_barang = 'abc', jumlah = '1', satuan = 'pcs', harga = '2000', total = '2000' WHERE kd_barang = '6765'
+QUERY: UPDATE barang SET nm_barang = 'abc', jumlah = '1', satuan = 'pcs', harga = '2000', total = '2000' WHERE kd_barang = '6765'
+QUERY: UPDATE barang SET nm_barang = 'abc', jumlah = '1', satuan = 'pcs', harga = '2000', total = '2000' WHERE kd_barang = '6765'
+QUERY: UPDATE barang SET nm_barang = 'sosis', jumlah = '4', satuan = 'Kg\nLiter\nPcs', harga = '2000.00', total = '8000.00' WHERE kd_barang = '99821'
+QUERY: UPDATE barang SET nm_barang = 'sosis', jumlah = '4', satuan = 'Kg\nLiter\nPcs', harga = '2000.00', total = '8000.00' WHERE kd_barang = '99821'
+QUERY: UPDATE barang SET nm_barang = 'wkwk', jumlah = '3', satuan = 'kg', harga = '4000', total = '12000' WHERE kd_barang = '1999'
+QUERY: UPDATE barang SET nm_barang = 'wkwk', jumlah = '3', satuan = 'kg', harga = '4000', total = '12000' WHERE kd_barang = '1999'
+QUERY: UPDATE barang SET nm_barang = 'wkwk', jumlah = '3', satuan = 'kg', harga = '4000', total = '12000' WHERE kd_barang = '1999'
+QUERY: UPDATE barang SET nm_barang = 'qiu', jumlah = '8', satuan = 'liter', harga = '3800', total = '30400' WHERE kd_barang = '1257'
+QUERY: UPDATE barang SET nm_barang = 'qiu', jumlah = '8', satuan = 'liter', harga = '3800', total = '30400' WHERE kd_barang = '1257'
+QUERY: UPDATE barang SET nm_barang = 'qiu', jumlah = '8', satuan = 'liter', harga = '3800', total = '30400' WHERE kd_barang = '1257'
+QUERY: UPDATE barang SET nm_barang = 'aw', jumlah = '5', satuan = 'liter', harga = '3800', total = '19000' WHERE kd_barang = '1999'
+QUERY: UPDATE barang SET nm_barang = 'kiw', jumlah = '3', satuan = 'liter', harga = '3800', total = '11400' WHERE kd_barang = '1876'
+QUERY: UPDATE barang SET nm_barang = 'kiw', jumlah = '3', satuan = 'liter', harga = '3800', total = '11400' WHERE kd_barang = '1876'
+QUERY: UPDATE barang SET nm_barang = 'cok', jumlah = '12', satuan = 'kg', harga = '3800', total = '45600' WHERE kd_barang = '1890'
+QUERY: UPDATE barang SET nm_barang = 'cok', jumlah = '12', satuan = 'kg', harga = '3800', total = '45600' WHERE kd_barang = '1890'
+QUERY: UPDATE barang SET nm_barang = 'cok', jumlah = '12', satuan = 'kg', harga = '3800', total = '45600' WHERE kd_barang = '1890'
+QUERY: UPDATE barang SET nm_barang = 'cok', jumlah = '12', satuan = 'kg', harga = '3800', total = '45600' WHERE kd_barang = '1890'
+QUERY: UPDATE barang SET nm_barang = 'cok', jumlah = '12', satuan = 'kg', harga = '3800', total = '45600' WHERE kd_barang = '1890'
+QUERY: UPDATE barang SET nm_barang = 'cok', jumlah = '12', satuan = 'kg', harga = '3800', total = '45600' WHERE kd_barang = '1890'
+QUERY: UPDATE barang SET nm_barang = 'cok', jumlah = '12', satuan = 'kg', harga = '3800', total = '45600' WHERE kd_barang = '1890'
+QUERY: UPDATE barang SET nm_barang = 'cok', jumlah = '12', satuan = 'kg', harga = '3800', total = '45600' WHERE kd_barang = '1890'
+QUERY: UPDATE barang SET nm_barang = 'cok', jumlah = '12', satuan = 'kg', harga = '3800', total = '45600' WHERE kd_barang = '1890'
+QUERY: UPDATE barang SET nm_barang = 'cok', jumlah = '12', satuan = 'Kg\nLiter\nPcs', harga = '3800.00', total = '45600.00' WHERE kd_barang = '1890'
+QUERY: UPDATE barang SET nm_barang = 'lol', jumlah = '3', satuan = 'pcs', harga = '7000', total = '21000' WHERE kd_barang = '2024'
+QUERY: UPDATE barang SET nm_barang = 'cok', jumlah = '12', satuan = 'Kg\nLiter\nPcs', harga = '3800.00', total = '45600.00' WHERE kd_barang = '1890'
+QUERY: UPDATE barang SET nm_barang = 'wkwk', jumlah = '9', satuan = 'kg', harga = '1200', total = '10800' WHERE kd_barang = '9897'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '4', satuan = 'pcs', harga = '4700', total = '18800' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '4', satuan = 'Kg\nLiter\nPcs', harga = '4700.00', total = '18800.00' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'lol', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '7000.00', total = '21000.00' WHERE kd_barang = '2024'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '4', satuan = 'Kg\nLiter\nPcs', harga = '4700.00', total = '18800.00' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'lol', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '7000.00', total = '21000.00' WHERE kd_barang = '2024'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '4', satuan = 'Kg\nLiter\nPcs', harga = '4700.00', total = '18800.00' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'aw', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '3800.00', total = '19000.00' WHERE kd_barang = '1999'
+QUERY: UPDATE barang SET nm_barang = 'lol', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '7000.00', total = '21000.00' WHERE kd_barang = '2024'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '4', satuan = 'Kg\nLiter\nPcs', harga = '4700.00', total = '18800.00' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'aw', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '3800.00', total = '19000.00' WHERE kd_barang = '1999'
+QUERY: UPDATE barang SET nm_barang = 'lol', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '7000.00', total = '21000.00' WHERE kd_barang = '2024'
+QUERY: UPDATE barang SET nm_barang = 'lok', jumlah = '8', satuan = 'Kg\nLiter\nPcs', harga = '999.00', total = '7992' WHERE kd_barang = '9090'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '4', satuan = 'Kg\nLiter\nPcs', harga = '4700.00', total = '18800.00' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'aw', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '3800.00', total = '19000.00' WHERE kd_barang = '1999'
+QUERY: UPDATE barang SET nm_barang = 'lol', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '7000.00', total = '21000.00' WHERE kd_barang = '2024'
+QUERY: UPDATE barang SET nm_barang = 'lok', jumlah = '8', satuan = 'Kg\nLiter\nPcs', harga = '9999.00', total = '79992.00' WHERE kd_barang = '9090'
+QUERY: UPDATE barang SET nm_barang = 'lok', jumlah = '8', satuan = 'Kg\nLiter\nPcs', harga = '9999.00', total = '79992.00' WHERE kd_barang = '9090'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '4', satuan = 'Kg\nLiter\nPcs', harga = '4700.00', total = '18800.00' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'aw', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '3800.00', total = '19000.00' WHERE kd_barang = '1999'
+QUERY: UPDATE barang SET nm_barang = 'lol', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '7000.00', total = '21000.00' WHERE kd_barang = '2024'
+QUERY: UPDATE barang SET nm_barang = 'as', jumlah = '3', satuan = 'pcs', harga = '45000', total = '135000' WHERE kd_barang = '12323'
+QUERY: UPDATE barang SET nm_barang = 'df', jumlah = '3', satuan = 'Kg', harga = '4000', total = '12000' WHERE kd_barang = '3211'
+QUERY: UPDATE barang SET nm_barang = 'df', jumlah = '3', satuan = 'Kg', harga = '4000', total = '12000' WHERE kd_barang = '3211'
+QUERY: UPDATE barang SET nm_barang = 'asdf', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '4000.00', total = '12000.00' WHERE kd_barang = '3211'
+QUERY: UPDATE barang SET nm_barang = 'pp', jumlah = '5', satuan = 'Kg', harga = '5000', total = '25000' WHERE kd_barang = '6767'
+QUERY: UPDATE barang SET nm_barang = 'asdf', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '4000.00', total = '12000.00' WHERE kd_barang = '3211'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '4', satuan = 'Kg\nLiter\nPcs', harga = '700.00', total = '2800.00' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'lol', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '7000.00', total = '21000.00' WHERE kd_barang = '2024'
+QUERY: UPDATE barang SET nm_barang = 'asdf', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '4000.00', total = '12000.00' WHERE kd_barang = '3211'
+QUERY: UPDATE barang SET nm_barang = 'asdf', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '4000.00', total = '12000.00' WHERE kd_barang = '3211'
+QUERY: UPDATE barang SET nm_barang = 'aa', jumlah = '2', satuan = '', harga = '9000', total = '18000' WHERE kd_barang = '12312'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '4', satuan = 'Kg\nLiter\nPcs', harga = '700.00', total = '2800.00' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'ef', jumlah = '8', satuan = 'pcs', harga = '4600', total = '36800' WHERE kd_barang = '5567'
+QUERY: UPDATE barang SET nm_barang = 'shampo', jumlah = '4', satuan = 'Kg\nLiter\nPcs', harga = '700.00', total = '2800.00' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'ef', jumlah = '8', satuan = 'Kg\nLiter\nPcs', harga = '4600.00', total = '36800.00' WHERE kd_barang = '5567'
+QUERY: UPDATE barang SET nm_barang = 'ef', jumlah = '8', satuan = 'Kg\nLiter\nPcs', harga = '4600.00', total = '36800.00' WHERE kd_barang = '5567'
+QUERY: UPDATE barang SET nm_barang = 'ef', jumlah = '8', satuan = 'Liter', harga = '4600.00', total = '36800.00' WHERE kd_barang = '5567'
+QUERY: UPDATE barang SET nm_barang = 'ef', jumlah = '8', satuan = 'Kg\nLiter\nPcs', harga = '4600.00', total = '36800.00' WHERE kd_barang = '5567'
+QUERY: UPDATE barang SET nm_barang = 'ef', jumlah = '8', satuan = 'Liter', harga = '4600.00', total = '36800.00' WHERE kd_barang = '5567'
+QUERY: UPDATE barang SET nm_barang = 'gg', jumlah = '8', satuan = 'liter', harga = '9000', total = '72000' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'gg', jumlah = '7', satuan = 'Kg\nLiter\nPcs', harga = '9000.00', total = '63000' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'gg', jumlah = '7', satuan = 'Kg\nLiter\nPcs', harga = '9000.00', total = '63000.00' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'ef', jumlah = '9', satuan = 'Kg\nLiter\nPcs', harga = '44600', total = '401400' WHERE kd_barang = '5567'
+QUERY: UPDATE barang SET nm_barang = 'ef', jumlah = '9', satuan = 'Kg\nLiter\nPcs', harga = '70000', total = '630000' WHERE kd_barang = '5567'
+QUERY: UPDATE barang SET nm_barang = 'ef', jumlah = '9', satuan = 'Kg\nLiter\nPcs', harga = '90000', total = '810000' WHERE kd_barang = '5567'
+QUERY: UPDATE barang SET nm_barang = 'aqua', jumlah = '3', satuan = 'pcs', harga = '4500', total = '13500' WHERE kd_barang = '6769'
+QUERY: UPDATE barang SET nm_barang = 'alamo', jumlah = '9', satuan = 'Pcs', harga = '2000', total = '18000' WHERE kd_barang = '5567'
+QUERY: UPDATE barang SET nm_barang = 'cleo', jumlah = '5', satuan = 'Liter', harga = '5000.00', total = '25000.00' WHERE kd_barang = '6767'
+QUERY: UPDATE barang SET nm_barang = 'ampo', jumlah = '7', satuan = 'Liter', harga = '9000.00', total = '63000.00' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'santri', jumlah = '3', satuan = 'liter', harga = '4500', total = '13500' WHERE kd_barang = '7000'
+QUERY: UPDATE barang SET nm_barang = 'e3eee', jumlah = '8', satuan = 'kg', harga = '30000', total = '240000' WHERE kd_barang = '4443'
+QUERY: UPDATE barang SET nm_barang = 'cleo', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '5000.00', total = '25000.00' WHERE kd_barang = '6767'
+QUERY: UPDATE barang SET nm_barang = '6555', jumlah = '6666', satuan = 'kg', harga = '555', total = '3699630' WHERE kd_barang = 'rr444'
+QUERY: UPDATE barang SET nm_barang = 'e3eee', jumlah = '8', satuan = 'Kg\nLiter\nPcs', harga = '30000.00', total = '240000.00' WHERE kd_barang = '4443'
+QUERY: UPDATE barang SET nm_barang = 'e3eee', jumlah = '8', satuan = 'Kg\nLiter\nPcs', harga = '30000.00', total = '240000.00' WHERE kd_barang = '4443'
+QUERY: UPDATE barang SET nm_barang = 'adfg', jumlah = '5', satuan = 'kg', harga = '5000', total = '25000' WHERE kd_barang = '8900'
+QUERY: UPDATE barang SET nm_barang = 'cleo', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '5000.00', total = '25000.00' WHERE kd_barang = '6767'
+QUERY: UPDATE barang SET nm_barang = 'cleo', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '5000.00', total = '25000.00' WHERE kd_barang = '6767'
+QUERY: UPDATE barang SET nm_barang = 'cleo', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '5000.00', total = '25000.00' WHERE kd_barang = '6767'
+QUERY: UPDATE barang SET nm_barang = 'cleo', jumlah = '5', satuan = 'Kg', harga = '5000.00', total = '25000.00' WHERE kd_barang = '6767'
+QUERY: UPDATE barang SET nm_barang = 'cleo', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '5000.00', total = '25000.00' WHERE kd_barang = '6767'
+QUERY: UPDATE barang SET nm_barang = 'cleo', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '5000.00', total = '25000.00' WHERE kd_barang = '6767'
+QUERY: UPDATE barang SET nm_barang = 'cleo', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '5000.00', total = '25000.00' WHERE kd_barang = '6767'
+QUERY: UPDATE barang SET nm_barang = 'cleo', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '5000.00', total = '25000.00' WHERE kd_barang = '6767'
+QUERY: UPDATE barang SET nm_barang = 'cleo', jumlah = '5', satuan = 'Kg\nLiter\nPcs', harga = '5000.00', total = '25000.00' WHERE kd_barang = '6767'
+QUERY: UPDATE barang SET nm_barang = 'ampo', jumlah = '7', satuan = 'Kg\nLiter\nPcs', harga = '9000.00', total = '63000.00' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'ampo', jumlah = '7', satuan = 'Kg\nLiter\nPcs', harga = '9000.00', total = '63000.00' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'ampo', jumlah = '7', satuan = 'Kg\nLiter\nPcs', harga = '9000.00', total = '63000.00' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'ampo', jumlah = '7', satuan = 'Kg\nLiter\nPcs', harga = '9000.00', total = '63000.00' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'ampo', jumlah = '7', satuan = 'Kg\nLiter\nPcs', harga = '9000.00', total = '63000.00' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'ampo', jumlah = '7', satuan = 'Kg\nLiter\nPcs', harga = '9000.00', total = '63000.00' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'ampo', jumlah = '7', satuan = 'Kg\nLiter\nPcs', harga = '9000.00', total = '63000.00' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'ampo', jumlah = '7', satuan = 'Kg\nLiter\nPcs', harga = '9000.00', total = '63000.00' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'ampo', jumlah = '7', satuan = 'Kg\nLiter\nPcs', harga = '9000.00', total = '63000.00' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'ampo', jumlah = '7', satuan = 'Kg\nLiter\nPcs', harga = '9000.00', total = '63000.00' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'ampo', jumlah = '7', satuan = 'Kg\nLiter\nPcs', harga = '9000.00', total = '63000.00' WHERE kd_barang = '6768'
+QUERY: UPDATE barang SET nm_barang = 'santri', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '4500.00', total = '13500.00' WHERE kd_barang = '7000'
+QUERY: UPDATE barang SET nm_barang = 'santri', jumlah = '3', satuan = 'Kg\nLiter\nPcs', harga = '4500.00', total = '13500.00' WHERE kd_barang = '7000'
+QUERY: UPDATE barang SET nm_barang = 'santri', jumlah = '3', satuan = 'Kg', harga = '4500.00', total = '13500.00' WHERE kd_barang = '7000'
+QUERY: UPDATE barang SET nm_barang = 'adfg', jumlah = '5', satuan = 'Liter', harga = '5000.00', total = '25000.00' WHERE kd_barang = '8900'
+QUERY: UPDATE barang SET nm_barang = 'abjk', jumlah = '2', satuan = 'pcs', harga = '2800', total = '5600' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'asd', jumlah = '7', satuan = 'kg', harga = '9000', total = '63000' WHERE kd_barang = '5678'
+QUERY: UPDATE barang SET nm_barang = 'fg', jumlah = '8', satuan = 'pcs', harga = '3400', total = '27200' WHERE kd_barang = '2342'
+QUERY: UPDATE barang SET nm_barang = 'er', jumlah = '2', satuan = 'liter', harga = '3480', total = '6960' WHERE kd_barang = '2134'
+QUERY: UPDATE barang SET nm_barang = 'abjk', jumlah = '2', satuan = 'Kg', harga = '2800.00', total = '5600.00' WHERE kd_barang = '1234'
+QUERY: UPDATE barang SET nm_barang = 'abjk', jumlah = '2', satuan = 'Kg', harga = '2800.00', total = '5600.00' WHERE kd_barang = '1234'
